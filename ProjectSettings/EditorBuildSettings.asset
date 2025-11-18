@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/StartMenu.unity
+    guid: 1d54c1c4c09fed2419cc582873b61234
+  - enabled: 1
+    path: Assets/Scenes/Demo 1.unity
+    guid: e1b793c40df980747b159fd6e9176269
+  - enabled: 1
+    path: Assets/Scenes/PauseMenu.unity
+    guid: f9332292b4e16ce4bb3a8b20590c0fc5
+  - enabled: 1
+    path: Assets/Scenes/PauseMenuByMuzammil.unity
+    guid: 707de365caa4e6d46b09809d3ea8a165
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: 6fe8ee3df0efebe48aae34567278cf67
+  - enabled: 1
+    path: Assets/Scenes/Level3.unity
+    guid: 074b4dfb7380fde4289551d0755a31cb
+  - enabled: 1
+    path: Assets/Scenes/EndGameScene.unity
+    guid: 4dd100f4895023c45bed4622a52c723e
+  - enabled: 1
+    path: Assets/Art/LowPoly Environment Pack/Demo/TakkenStyleScene.unity
+    guid: bd98e23e0d5598a47b8d2ea6300f36cd
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
